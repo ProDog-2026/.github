@@ -9,7 +9,7 @@
 <h1 align="center">AI가 이 메일을 읽어도 될까?</h1>
 
 <p align="center">
-  ProDog의 <strong>PromptShield</strong>는 Gmail에 숨어 있는 <strong>프롬프트 인젝션</strong>을 탐지합니다.<br>
+  ProDog은 Gmail에 숨어 있는 <strong>프롬프트 인젝션</strong>을 탐지합니다.<br>
   메일과 PDF 첨부를 정적으로 검사하고, 의심되는 경우 격리 환경에서 한 번 더 검증합니다.
 </p>
 
